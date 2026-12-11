@@ -1,4 +1,13 @@
-## Hi there 👋
+<div align="center">
+ 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:9333ea&height=180&section=header&text=Miguel&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35%22/%3E"/>
+ 
+</div>
+
+ eu qualquer coisa
+ dhgf
+ 
+
 
 <!--
 **Migueldev676767/Migueldev676767** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
